@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: #F5F6FA;
+  color: #2D3748;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C5D1E3;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8FA3C7;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-100;
+}
+
+.btn-primary {
+  @apply bg-primary-500 text-white rounded-lg px-4 py-2 hover:bg-primary-600 transition-colors duration-200 font-medium;
+}
+
+.btn-secondary {
+  @apply bg-white text-primary-500 border border-primary-500 rounded-lg px-4 py-2 hover:bg-primary-50 transition-colors duration-200 font-medium;
+}
+
+.btn-accent {
+  @apply bg-accent-300 text-white rounded-lg px-4 py-2 hover:bg-accent-400 transition-colors duration-200 font-medium;
+}
+
+.input-field {
+  @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 transition-colors duration-200 bg-white;
+}
+
+.table-row-even {
+  @apply bg-gray-50;
+}
+
+.table-row-hover:hover {
+  @apply bg-primary-50;
+}
